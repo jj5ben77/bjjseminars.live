@@ -2,6 +2,11 @@
 
 Public updates to [BJJ Seminars Live](https://bjjseminars.live/) are documented here by release date.
 
+## 2026-11-23
+
+- Added JT Torres at ODA Jiu Jitsu (December 2) and Kevin Roddy at Lucky Cat Grappling Co. (November 22), with original flyers and source links.
+- Added The Lab Jiu-Jitsu in Toms River with its verified Instagram account and address.
+
 ## 2026-11-18
 
 - Added seven events with original flyers: Rafael Silveira at Heritage, Dailah Martinez at Deadweight, Paul Schreiner at Marcelo Garcia Academy, Matt Dvorovy at Otherworld, Mauricio Ruffy at Nick Catone MMA, Downbeach/JCC's free seminar, and Girls in Gis at Apache MMA.
