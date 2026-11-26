@@ -2,6 +2,10 @@
 
 Public updates to [BJJ Seminars Live](https://bjjseminars.live/) are documented here by release date.
 
+## 2026-11-26
+
+- Added Jon Thomas at Wisdom Jiu Jitsu Academy (December 5–6) and Lucas Lepri at Alliance Saratoga (January 9, 2027), with original flyers and source links.
+
 ## 2026-11-23
 
 - Added JT Torres at ODA Jiu Jitsu (December 2) and Kevin Roddy at Lucky Cat Grappling Co. (November 22), with original flyers and source links.
