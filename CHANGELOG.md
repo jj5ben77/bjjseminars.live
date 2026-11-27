@@ -4,6 +4,8 @@ Public updates to [BJJ Seminars Live](https://bjjseminars.live/) are documented 
 
 ## 2026-11-26
 
+- Added Thiago Angelon at Renzo Gracie Middletown, NY (December 12), with the original flyer and source link.
+
 - Added Jon Thomas at Wisdom Jiu Jitsu Academy (December 5–6) and Lucas Lepri at Alliance Saratoga (January 9, 2027), with original flyers and source links.
 
 ## 2026-11-23
