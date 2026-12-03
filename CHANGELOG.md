@@ -2,6 +2,11 @@
 
 Public updates to [BJJ Seminars Live](https://bjjseminars.live/) are documented here by release date.
 
+## 2026-12-03
+
+- Added Stranger Danger (Kids) at Silver Fox (December 4), Kanan Clarke-Jones at Ascend (December 19), Garry Tonon at Kano (December 20), and Mario Sperry at Tai Kai (February 6, 2027), with original flyers and source links.
+- Added Strategos Jiu-Jitsu in Congers with its verified Instagram account, website, and address.
+
 ## 2026-11-26
 
 - Added Thiago Angelon at Renzo Gracie Middletown, NY (December 12), with the original flyer and source link.
