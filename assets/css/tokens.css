@@ -2,7 +2,8 @@
 :root{
   /* section: theme | purpose: core colors */
   --page-background-color: #ebebeb;
-  --page-header-color: #234c31;
+  /* Match customization.js so the first paint uses the settled light-theme color. */
+  --page-header-color: #1f2326;
   --icons-color: #234c31;
   --table-header-column-color: rgba(232, 221, 198, 0.85);
   --table-field-column-color: #e2e4e4;

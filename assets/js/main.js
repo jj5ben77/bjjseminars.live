@@ -1,6 +1,7 @@
 // main.js
 // purpose: app bootstrap + data loading + render orchestration
 
+import { applyCustomization } from "../../customization.js?v=20261212-stable-colors";
 import { loadCSV, normalizeDirectoryRow, normalizeEventRow } from "./data.js?v=20260823-instagram-links";
 import { state, setIndexQuery, setEventsQuery, setIndexEventsQuery, setIndexDistanceMiles, setIndexDistanceFrom, setEventsDistanceMiles, setEventsDistanceFrom } from "./state.js?v=20260813-index-regions";
 import { filterEvents } from "./filters.js?v=20261001-area-carousel";
@@ -297,7 +298,6 @@ function renderCarousels(featured = null){
 
 
 async function init(){
-  const { applyCustomization } = await import(`../../customization.js?v=${Date.now()}`);
   applyCustomization();
   initThemeToggle();
   restoreSavedView();
