@@ -2,6 +2,11 @@
 
 Public updates to [BJJ Seminars Live](https://bjjseminars.live/) are documented here by release date.
 
+## 2026-12-12
+
+- Added Marcio Bittencourt at Dento (December 13), Luis Azeredo at Chute Boxe (December 19), Garry Tonon at 5FIFTY5 (December 19), Michael Liera Jr. at Essential (December 29), Christos Papadelos at Ronin (January 16, 2027), and Clark Gracie at Montclair Martial Arts (February 5, 2027).
+- Included all six original flyers and source links, and verified each host gym is already in the directory.
+
 ## 2026-12-03
 
 - Added Stranger Danger (Kids) at Silver Fox (December 4), Kanan Clarke-Jones at Ascend (December 19), Garry Tonon at Kano (December 20), and Mario Sperry at Tai Kai (February 6, 2027), with original flyers and source links.
