@@ -14,7 +14,7 @@ import { initEventsPills, initIndexPills } from "./ui/pills.js?v=20261001-area-c
 import { wireSearch, wireSearchSuggestions } from "./ui/search.js?v=20261001-dynamic-quick-carousel";
 import { closePricingPopup, wirePricingPopup } from "./ui/pricing.js";
 import { activeEventsState, setActiveEventsQuery, setViewUI, syncActiveViewHeight, wireViewToggle } from "./ui/viewToggle.js?v=20260823-simple-gym-index";
-import { dirToIndexEventRow, ensureDistanceOriginOptions, filterIndexDirectoryAsEvents, syncDistanceUIFromState } from "./indexDirectory.js?v=20260823-simple-gym-index";
+import { dirToIndexEventRow, ensureDistanceOriginOptions, filterIndexDirectoryAsEvents, syncDistanceUIFromState } from "./indexDirectory.js?v=20261212-gyms-alex";
 
 let directoryRows = [];
 let eventRows = [];

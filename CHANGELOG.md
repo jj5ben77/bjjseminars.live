@@ -4,6 +4,11 @@ Public updates to [BJJ Seminars Live](https://bjjseminars.live/) are documented 
 
 ## 2026-12-12
 
+- Added 16 verified gym and training locations: Telos, Ramapo Valley, Tiger Schulmann’s Hoboken, Academy 2717, GTG Gym HQ, Samskeyti, Choson/Team Conda, Team Jucao Newark, Matos & Mora, DURO, Korean Tiger Studios, Hinds LIC, Tiger Schulmann’s Farmingdale, Glory North Shore, Edge Wrestling Hoboken, and Double Play Jiu Jitsu.
+- Included map coordinates for all 16 additions so they appear in nearby ZIP searches, and verified GTG’s full address.
+- Corrected area filtering for Hoboken, East Rutherford, and Mays Landing.
+- Added Alex Lysenko’s December 12 seminar at Telos with the original flyer, free admission, and the [official announcement](https://www.instagram.com/telosbjj/reel/DgdUCFCiaqs/).
+
 - Fixed the green-to-black header and filter-bar flash during page loading by matching startup colors and caching the customization module consistently.
 
 - Added Marcio Bittencourt at Dento (December 13), Luis Azeredo at Chute Boxe (December 19), Garry Tonon at 5FIFTY5 (December 19), Michael Liera Jr. at Essential (December 29), Christos Papadelos at Ronin (January 16, 2027), and Clark Gracie at Montclair Martial Arts (February 5, 2027).
