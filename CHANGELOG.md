@@ -2,6 +2,13 @@
 
 Public updates to [BJJ Seminars Live](https://bjjseminars.live/) are documented here by release date.
 
+## 2026-12-15
+
+- Added five seminar announcements with original flyers: Christos Papadelos at Electric City BJJ, Matheus Diniz at UFC Gym Jiu-Jitsu Jiu Livre, Christian DeFiris's December 29 Gi and December 30 No-Gi sessions at Catskills BJJ, Garry Tonon at Renzo Gracie Northern Valley, and Luis AP Gil at Rollstar.
+- Added Katie Petscavage's free women's intro class at Princeton BJJ, labeled as an intro class in the event list and flyer carousel.
+- Added verified host Catskills Brazilian Jiu Jitsu in Roxbury, New York, with its official Instagram, website, and address. Unverified coordinates and open-mat details remain blank.
+- Marked Garry Tonon's Northern Valley event as RGNV members only.
+
 ## 2026-12-12
 
 - Added 16 verified gym and training locations: Telos, Ramapo Valley, Tiger Schulmann’s Hoboken, Academy 2717, GTG Gym HQ, Samskeyti, Choson/Team Conda, Team Jucao Newark, Matos & Mora, DURO, Korean Tiger Studios, Hinds LIC, Tiger Schulmann’s Farmingdale, Glory North Shore, Edge Wrestling Hoboken, and Double Play Jiu Jitsu.

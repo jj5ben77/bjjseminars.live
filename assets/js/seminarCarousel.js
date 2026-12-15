@@ -8,7 +8,7 @@ export function renderSeminarCarousels(root, rows, { onSelect, featured = null }
   const today = localMidnight();
   const monthStart = new Date(today.getFullYear(), today.getMonth(), 1);
   const nextMonth = new Date(today.getFullYear(), today.getMonth() + 1, 1);
-  const seminars = rows.filter((row) => String(row.TYPE || row.EVENT || "").trim().toLowerCase() === "seminar");
+  const seminars = rows.filter((row) => ["seminar", "intro class"].includes(String(row.TYPE || row.EVENT || "").trim().toLowerCase()));
 
   const thisMonthRows = seminars
     .filter((row) => {
@@ -125,6 +125,7 @@ function buildSeminarCard(row, onSelect){
   }
 
   const instructor = String(row.FOR || row.NAME || "Seminar").trim() || "Seminar";
+  const eventType = String(row.TYPE || row.EVENT || "Seminar").trim() || "Seminar";
   const gym = String(row.GYM || row.WHERE || "Location coming soon").trim() || "Location coming soon";
   const city = String(row.CITY || "").trim();
   const state = String(row.STATE || "").trim();
@@ -137,7 +138,7 @@ function buildSeminarCard(row, onSelect){
   if(poster){
     card.classList.add("seminarCard--poster");
     card.innerHTML = `
-      <img class="seminarCard__poster" src="${escapeHtml(poster)}" alt="${escapeHtml(`${instructor} seminar poster`)}" loading="lazy" />
+      <img class="seminarCard__poster" src="${escapeHtml(poster)}" alt="${escapeHtml(`${instructor} ${eventType.toLowerCase()} poster`)}" loading="lazy" />
       <span class="seminarCard__posterShade" aria-hidden="true"></span>
       <span class="seminarCard__posterMeta">
         <span class="seminarCard__posterDate">${escapeHtml(formatFullDate(date))}</span>
@@ -155,7 +156,7 @@ function buildSeminarCard(row, onSelect){
       <span class="seminarCard__day">${escapeHtml(date ? String(date.getDate()).padStart(2, "0") : "--")}</span>
     </span>
     <span class="seminarCard__body">
-      <span class="seminarCard__type">Seminar</span>
+      <span class="seminarCard__type">${escapeHtml(eventType)}</span>
       <span class="seminarCard__name">${escapeHtml(instructor)}</span>
       <span class="seminarCard__gym">${escapeHtml(gym)}</span>
       <span class="seminarCard__location">${escapeHtml(location || formatFullDate(date))}</span>
