@@ -272,6 +272,19 @@ function renderEventRow(r){
   row.className = "row row--events";
   const sourceUrl = String(r.SOURCE || "").trim();
   const athleteName = escapeHtml(r.FOR || "—");
+  let registrationUrl = "";
+  try {
+    const url = new URL(String(r["REGISTRATION URL"] || "").trim());
+    if(url.protocol === "https:" && !url.username && !url.password) registrationUrl = url.href;
+  } catch {}
+  const poster = String(r.POSTER || "").trim();
+  const localFlyer = /^assets\/posters\/(?:[\w-]+\/)*[\w.-]+\.(?:avif|gif|jpeg|jpg|png|webp)$/i.test(poster);
+  const eventName = escapeHtml(`${r.FOR || "this event"} at ${getWhereText(r)}`);
+  const eventLinks = registrationUrl ? `
+    <div class="cell__sub">
+      ${localFlyer ? `<a class="cell__forLink" href="${escapeHtml(poster)}" target="_blank" rel="noopener noreferrer" aria-label="View original flyer for ${eventName}">Original flyer</a> <span aria-hidden="true">·</span> ` : ""}
+      <a class="cell__forLink" href="${escapeHtml(registrationUrl)}" target="_blank" rel="noopener noreferrer" aria-label="Register for ${eventName}">Register</a>
+    </div>` : "";
 
   const rawDate = String(r.DATE ?? "").trim();
   const parsed = r._date || (rawDate ? parseEventDate(rawDate) : null);
@@ -321,6 +334,7 @@ function renderEventRow(r){
     </div>
     <div class="cell__top cell__for">${sourceUrl ? `<a class="cell__forLink" href="${escapeHtml(sourceUrl)}" target="_blank" rel="noopener noreferrer">${athleteName}</a>` : athleteName}</div>
     <div class="cell__sub cell__where">${escapeHtml(getWhereText(r))}</div>
+    ${eventLinks}
   `;
 
   const c3 = document.createElement("div");
@@ -341,7 +355,7 @@ function renderEventRow(r){
   row.appendChild(c2);
   row.appendChild(c3);
   row.appendChild(c4);
-  if(sourceUrl){
+  if(sourceUrl && !registrationUrl){
     row.classList.add("row--source");
     row.tabIndex = 0;
     row.setAttribute("role", "link");

@@ -5,7 +5,7 @@ import { applyCustomization } from "../../customization.js?v=20261212-stable-col
 import { loadCSV, normalizeDirectoryRow, normalizeEventRow } from "./data.js?v=20260823-instagram-links";
 import { state, setIndexQuery, setEventsQuery, setIndexEventsQuery, setIndexDistanceMiles, setIndexDistanceFrom, setEventsDistanceMiles, setEventsDistanceFrom } from "./state.js?v=20260813-index-regions";
 import { filterEvents } from "./filters.js?v=20261001-area-carousel";
-import { renderEventsGroups, renderIndexEventsGroups } from "./render.js?v=20260823-directory-social-links";
+import { renderEventsGroups, renderIndexEventsGroups } from "./render.js?v=20261216-event-registration";
 import { renderSeminarCarousels } from "./seminarCarousel.js?v=20261215-intro-class";
 
 import { $ } from "./utils/dom.js?v=20260210-911";

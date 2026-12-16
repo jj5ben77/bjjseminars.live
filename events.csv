@@ -1,4 +1,4 @@
-EVENT,FOR,WHERE,CITY,STATE,DAY,DATE,MEMBER,NONMEMBER,PRESALE,CASH,VENMO,SIGN UP,LAT,LON,CREATED,POSTER,SOURCE
+EVENT,FOR,WHERE,CITY,STATE,DAY,DATE,MEMBER,NONMEMBER,PRESALE,CASH,VENMO,SIGN UP,LAT,LON,CREATED,POSTER,SOURCE,REGISTRATION URL
 Seminar,Brian Glick,First Colony BJJ,Marblehead,Massachusetts,Thursday,9/25/2025,,,,,,,42.495629,-70.835820,
 Seminar,Mike Wacker,Black Hole Jiu Jitsu,Seymour,Connecticut,Friday,9/26/2025,,,,,,,41.385466,-73.083641,
 Seminar,Christos Papadelos,Lauzon MMA,Canton,Massachusetts,Sunday,9/28/2025,,,,,,,42.175737,-71.125385,
@@ -641,4 +641,4 @@ Seminar,Matheus Diniz,UFC Gym Jiu-Jitsu Jiu Livre,New York,NYC,Wednesday,12/30/2
 Seminar,Christian DeFiris (Gi),Catskills Brazilian Jiu Jitsu,Roxbury,New York State,Tuesday,12/29/2026,75 one day / 120 both days,75 one day / 120 both days,,,,,,,12/15/2026,assets/posters/christian-defiris-catskills-2026-12-29-30.jpg,https://www.instagram.com/catskills_bjj/p/Dg2oN6bRyc1/
 Seminar,Christian DeFiris (No-Gi),Catskills Brazilian Jiu Jitsu,Roxbury,New York State,Wednesday,12/30/2026,75 one day / 120 both days,75 one day / 120 both days,,,,,,,12/15/2026,assets/posters/christian-defiris-catskills-2026-12-29-30.jpg,https://www.instagram.com/catskills_bjj/p/Dg2oN6bRyc1/
 Seminar,Garry Tonon (RGNV Members Only),Renzo Gracie Northern Valley,Northvale,New Jersey,Monday,12/21/2026,,Members only,,,,,,,12/15/2026,assets/posters/garry-tonon-renzo-northern-valley-2026-12-21.jpg,https://www.instagram.com/carl_massaro/p/DgiUQFCpe9A/
-Seminar,Luis AP Gil,ROLLSTAR Jiu Jitsu,Hackensack,New Jersey,Monday,12/21/2026,35,35,,,,,,,12/15/2026,assets/posters/luis-ap-gil-rollstar-2026-12-21.jpg,https://www.instagram.com/rollstar.hq/p/Dg8wq3vPCCJ/
+Seminar,Luis AP Gil,ROLLSTAR Jiu Jitsu,Hackensack,New Jersey,Monday,12/21/2026,35,35,,,,,,,12/15/2026,assets/posters/luis-ap-gil-rollstar-2026-12-21.jpg,https://www.instagram.com/rollstar.hq/p/Dg8wq3vPCCJ/,https://www.rollstarbjj.com/jiu-jitsu-seminars-events/p/luis-gil-dec21
