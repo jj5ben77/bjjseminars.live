@@ -6,7 +6,7 @@ import { loadCSV, normalizeDirectoryRow, normalizeEventRow } from "./data.js?v=2
 import { state, setIndexQuery, setEventsQuery, setIndexEventsQuery, setIndexDistanceMiles, setIndexDistanceFrom, setEventsDistanceMiles, setEventsDistanceFrom } from "./state.js?v=20260813-index-regions";
 import { filterEvents } from "./filters.js?v=20261001-area-carousel";
 import { renderEventsGroups, renderIndexEventsGroups } from "./render.js?v=20261216-event-registration";
-import { renderSeminarCarousels } from "./seminarCarousel.js?v=20261215-intro-class";
+import { renderSeminarCarousels } from "./seminarCarousel.js?v=20261219-teaching-events";
 
 import { $ } from "./utils/dom.js?v=20260210-911";
 import { applyDistanceFilter } from "./utils/geo.js?v=20261001-zip-focus-fix";
@@ -111,7 +111,7 @@ const INDEX_REGIONS = Object.freeze({
 function isPublishedSeminar(row){
   const type = String(row.TYPE || row.EVENT || "").trim().toUpperCase();
   const area = String(row.STATE || "").trim().toUpperCase();
-  return (type === "SEMINAR" || type === "INTRO CLASS") && EVENTS_AREAS.has(area);
+  return ["SEMINAR", "INTRO CLASS", "WORKSHOP", "GUEST CLASS"].includes(type) && EVENTS_AREAS.has(area);
 }
 
 function syncIndexDistanceUI(){

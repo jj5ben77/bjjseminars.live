@@ -8,7 +8,7 @@ export function renderSeminarCarousels(root, rows, { onSelect, featured = null }
   const today = localMidnight();
   const monthStart = new Date(today.getFullYear(), today.getMonth(), 1);
   const nextMonth = new Date(today.getFullYear(), today.getMonth() + 1, 1);
-  const seminars = rows.filter((row) => ["seminar", "intro class"].includes(String(row.TYPE || row.EVENT || "").trim().toLowerCase()));
+  const seminars = rows.filter((row) => ["seminar", "intro class", "workshop", "guest class"].includes(String(row.TYPE || row.EVENT || "").trim().toLowerCase()));
 
   const thisMonthRows = seminars
     .filter((row) => {

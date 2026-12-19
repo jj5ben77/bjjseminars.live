@@ -2,6 +2,12 @@
 
 Public updates to [BJJ Seminars Live](https://bjjseminars.live/) are documented here by release date.
 
+## 2026-12-19
+
+- Added Ben Tallini's January 16, 2027 passing seminar at Oswego Jiu Jitsu, Barry Danielian's December 20 self-defense community workshop at Samskeyti Grappling, and Gianni Grippo's December 23 guest class at Bataille, with original flyers and source links.
+- Included workshops and guest classes in the event list and flyer carousels with their accurate event labels. Gianni's public class is at 7 PM with RSVP; the separate 6 PM class is invitation only.
+- Added verified gym listings for Wolves Den Jiu Jitsu in Northfield, Lions Den Martial Arts & Fitness in East Greenbush, and Sambo Lab in Brooklyn, with official Instagram accounts and verified addresses. Sambo Lab's unknown website and unverified open-mat details remain blank.
+
 ## 2026-12-15
 
 - Added five seminar announcements with original flyers: Christos Papadelos at Electric City BJJ, Matheus Diniz at UFC Gym Jiu-Jitsu Jiu Livre, Christian DeFiris's December 29 Gi and December 30 No-Gi sessions at Catskills BJJ, Garry Tonon at Renzo Gracie Northern Valley, and Luis AP Gil at Rollstar.
