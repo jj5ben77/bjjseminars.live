@@ -2,6 +2,12 @@
 
 Public updates to [BJJ Seminars Live](https://bjjseminars.live/) are documented here by release date.
 
+## 2026-12-22
+
+- Added Gabby Czernik at Otherworld Jiu Jitsu on January 8, Hugh McKenna at Masterskya on January 10, and Ben Gardner at APEX Combat Sports on February 20, 2027. All three listings include original flyers and source links. Ben Gardner’s listing also includes online registration.
+- Added BJJ 4 ALL in Union City, NJ, to the gym directory with its address, website, and Instagram account.
+- Listed Frame Lab Jiu Jitsu in Fresh Meadows, Queens, and The Dojo Accord in Accord, NY, as coming soon. Both listings include street addresses and Instagram links.
+
 ## 2026-12-19
 
 - Added Ben Tallini's January 16, 2027 passing seminar at Oswego Jiu Jitsu, Barry Danielian's December 20 self-defense community workshop at Samskeyti Grappling, and Gianni Grippo's December 23 guest class at Bataille, with original flyers and source links.
