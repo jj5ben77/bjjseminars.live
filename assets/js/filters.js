@@ -257,7 +257,9 @@ export function filterEvents(rows, state){
   const tokenNextWeekend = extractNextWeekendToken(tokenWeekend.remaining);
   const tokenDateRange = extractDateRangeTokens(tokenNextWeekend.remaining);
 
-  const cs = clauses(tokenDateRange.remaining);
+  // A year in search refers to the event date. The text index also includes
+  // CREATED, source links and poster filenames, which can contain other years.
+  const terms = clauses(tokenDateRange.remaining).flatMap(c => c.split(" "));
   const wantsNew = tokenNew.wantsNew;
   const wantsWeekend = tokenWeekend.wantsWeekend;
   const wantsNextWeekend = tokenNextWeekend.wantsNextWeekend;
@@ -265,7 +267,7 @@ export function filterEvents(rows, state){
   const wantsNextWeek = tokenDateRange.wantsNextWeek;
   const wantsThisMonth = tokenDateRange.wantsThisMonth;
 
-  if(!cs.length && !wantsNew && !wantsWeekend && !wantsNextWeekend && !wantsThisWeek && !wantsNextWeek && !wantsThisMonth && !wantsZipCurrentMonth) return out;
+  if(!terms.length && !wantsNew && !wantsWeekend && !wantsNextWeekend && !wantsThisWeek && !wantsNextWeek && !wantsThisMonth && !wantsZipCurrentMonth) return out;
 
   return out.filter(r => {
     if(wantsNew && !isRowNew(r)) return false;
@@ -276,12 +278,14 @@ export function filterEvents(rows, state){
     if(wantsThisMonth && !isRowThisMonth(r)) return false;
     if(wantsZipCurrentMonth && !isRowThisMonth(r)) return false;
 
-    if(!cs.length) return true;
+    if(!terms.length) return true;
 
     const group = r._monthYearLabel || monthYearLabel(r.DATE);
     const base = r.searchText ?? `${r.YEAR} ${r.STATE} ${r.CITY} ${r.GYM} ${r.TYPE} ${r.DATE}`;
-    const hay = `${base} ${group}`;
+    const hay = `${base} ${group}`.toLowerCase();
 
-    return cs.every(c => includesAllWords(hay, c));
+    return terms.every(term => /^(?:19|20)\d{2}$/.test(term)
+      ? term === (r._eventYear || eventYear(r))
+      : hay.includes(term));
   });
 }

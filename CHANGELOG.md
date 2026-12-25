@@ -2,6 +2,18 @@
 
 Public updates to [BJJ Seminars Live](https://bjjseminars.live/) are documented here by release date.
 
+## 2026-12-25
+
+- Added three 2027 seminars with original flyers and Instagram links. Roberto “Roleta” Magalhães comes to Wantagh on January 15, Chris Haueter to Absecon on May 22, and Chad Lyman to Toms River on July 13.
+- Added Modern Fighting Concepts in Absecon and Shore Martial Arts in Toms River to the gym directory. Both listings include addresses, websites, Instagram profiles, and ZIP-based locations for nearby searches.
+- Included Absecon in the South Jersey filter.
+- Fixed year searches so seminars match the year they take place, even when added to the site the previous year.
+- Restored missing locations for 62 gyms and 49 events, including 13 upcoming seminars. Nearby searches use approximate [GeoNames ZIP coordinates](https://www.geonames.org/postal-codes/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). AK BJJ lists only Somerset County, so its approximate location uses the [Census Bureau county reference point](https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2024.html).
+- Combined the two Silver Fox East Hanover listings, keeping the street address and coordinates. Added Union BJJ MMA’s Gibbstown address and corrected its seminar location.
+- Corrected gym locations and regional filters, including Close Quarters in Mantua Township, Unity on West 14th Street, and APEX Combat Sports in Johnson City.
+- Updated the header’s GitHub link to open [this site’s repository](https://github.com/jj5ben77/bjjseminars.live).
+- Fixed single-result searches to display “1 gym” or “1 event.”
+
 ## 2026-12-22
 
 - Added Gabby Czernik at Otherworld Jiu Jitsu on January 8, Hugh McKenna at Masterskya on January 10, and Ben Gardner at APEX Combat Sports on February 20, 2027. All three listings include original flyers and source links. Ben Gardner’s listing also includes online registration.

@@ -4,7 +4,7 @@
 import { applyCustomization } from "../../customization.js?v=20261212-stable-colors";
 import { loadCSV, normalizeDirectoryRow, normalizeEventRow } from "./data.js?v=20260823-instagram-links";
 import { state, setIndexQuery, setEventsQuery, setIndexEventsQuery, setIndexDistanceMiles, setIndexDistanceFrom, setEventsDistanceMiles, setEventsDistanceFrom } from "./state.js?v=20260813-index-regions";
-import { filterEvents } from "./filters.js?v=20261001-area-carousel";
+import { filterEvents } from "./filters.js?v=20261225-event-year";
 import { renderEventsGroups, renderIndexEventsGroups } from "./render.js?v=20261216-event-registration";
 import { renderSeminarCarousels } from "./seminarCarousel.js?v=20261219-teaching-events";
 
@@ -14,7 +14,7 @@ import { initEventsPills, initIndexPills } from "./ui/pills.js?v=20261001-area-c
 import { wireSearch, wireSearchSuggestions } from "./ui/search.js?v=20261001-dynamic-quick-carousel";
 import { closePricingPopup, wirePricingPopup } from "./ui/pricing.js";
 import { activeEventsState, setActiveEventsQuery, setViewUI, syncActiveViewHeight, wireViewToggle } from "./ui/viewToggle.js?v=20260823-simple-gym-index";
-import { dirToIndexEventRow, ensureDistanceOriginOptions, filterIndexDirectoryAsEvents, syncDistanceUIFromState } from "./indexDirectory.js?v=20261212-gyms-alex";
+import { dirToIndexEventRow, ensureDistanceOriginOptions, filterIndexDirectoryAsEvents, syncDistanceUIFromState } from "./indexDirectory.js?v=20261225-zip-coverage";
 
 let directoryRows = [];
 let eventRows = [];
@@ -140,6 +140,10 @@ function setSearchQueryForActiveView(val){
   setActiveEventsQuery(val, { setIndexEventsQuery, setEventsQuery });
 }
 
+function resultCount(count, noun, pending){
+  const label = `${count} ${noun}${count === 1 ? "" : "s"}`;
+  return pending > 0 ? `${label} (locating ${pending}…)` : label;
+}
 
 function renderEventsView(){
   const distRes = applyDistanceFilter(
@@ -153,15 +157,7 @@ function renderEventsView(){
 
   const evFiltered = filterEvents(distRes.rows, state);
   renderEventsGroups($("eventsRoot"), evFiltered);
-
-  if(distRes.active){
-    const pending = Number(distRes.pending) || 0;
-    $("eventsStatus").textContent = pending > 0
-      ? `${evFiltered.length} events (locating ${pending}…)`
-      : `${evFiltered.length} events`;
-  } else {
-    $("eventsStatus").textContent = `${evFiltered.length} events`;
-  }
+  $("eventsStatus").textContent = resultCount(evFiltered.length, "event", distRes.pending);
 }
 
 function renderIndexView(){
@@ -178,15 +174,7 @@ function renderIndexView(){
   const idxFiltered = filterIndexDirectoryAsEvents(idxRows, state.indexEvents);
   renderIndexRegionTabs();
   renderIndexEventsGroups($("indexEventsRoot"), idxFiltered);
-
-  if(distRes.active){
-    const pending = Number(distRes.pending) || 0;
-    $("status").textContent = pending > 0
-      ? `${idxFiltered.length} gyms (locating ${pending}…)`
-      : `${idxFiltered.length} gyms`;
-  } else {
-    $("status").textContent = `${idxFiltered.length} gyms`;
-  }
+  $("status").textContent = resultCount(idxFiltered.length, "gym", distRes.pending);
 }
 
 function renderIndexRegionTabs(){
